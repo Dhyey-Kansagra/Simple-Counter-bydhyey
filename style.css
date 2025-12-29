@@ -1,0 +1,68 @@
+ :root {
+     --primary: #0a66c2;
+     --bg: #f4f6fb;
+     --card: #ffffff;
+     --text: #222;
+ }
+
+ * {
+     box-sizing: border-box;
+     font-family: "Inter", Arial, sans-serif;
+ }
+
+ body {
+     margin: 0;
+     min-height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     background: var(--bg);
+ }
+
+ .counter-box {
+     background: var(--card);
+     padding: 30px 40px;
+     border-radius: 14px;
+     box-shadow: 0 10px 30px rgba(10, 102, 194, 0.15);
+     text-align: center;
+     width: 280px;
+ }
+
+ .counter-box h1 {
+     font-size: 22px;
+     margin-bottom: 10px;
+     color: var(--text);
+ }
+
+ #count {
+     font-size: 48px;
+     font-weight: 700;
+     margin: 20px 0;
+     color: var(--primary);
+ }
+
+ button {
+     background: var(--primary);
+     color: #fff;
+     border: none;
+     padding: 12px 24px;
+     font-size: 16px;
+     border-radius: 8px;
+     cursor: pointer;
+     transition: transform 0.1s ease, box-shadow 0.1s ease;
+     box-shadow: 0 4px 12px rgba(10, 102, 194, 0.3);
+ }
+
+ button:hover {
+     box-shadow: 0 6px 16px rgba(10, 102, 194, 0.4);
+ }
+
+ button:active {
+     transform: translateY(1px);
+ }
+
+ .author {
+     margin-top: 12px;
+     font-size: 12px;
+     color: #777;
+ }
